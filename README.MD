@@ -72,6 +72,18 @@ WHO data show that nearly all countries are above recommended limits and many ha
 
 ---
 
+## Demo
+
+Here are some screenshots showing PANGEA in action:
+
+![PANGEA Dashboard Demo 1](Demo1.png)
+*Demo 1: Overview of multi-city pollution trends.*
+
+![PANGEA Dashboard Demo 2](Demo2.png)
+*Demo 2: AI-generated recommendations for a selected city.*
+
+---
+
 ## Societal Impact
 
 PANGEA bridges data with public empowerment. By making analysis transparent, ordinary people can learn why their city’s air is polluted and what can be done. For example, in Accra, public education on cookstoves and waste burning was key to improving air quality[5]; similarly, PANGEA educates users on local causes. It also promotes accountability by enabling citizens to question officials if scores fall or policies lack.
